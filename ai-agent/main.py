@@ -11,5 +11,7 @@ logging.getLogger("shiftleft").setLevel(logging.INFO)
 from app.app_factory import create_app
 
 
+import utils.transport
+import utils.session
 app = create_app()
 
